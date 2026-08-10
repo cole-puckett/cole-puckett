@@ -2,7 +2,7 @@
 
 Building toward backend/systems engineering and AI infrastructure.
 
-**Currently working on:** Multi-threaded C++ HTTP server (POSIX sockets, C++ standard library)
+**Currently working on:** Multi-threaded C++ [HTTP Server](https://github.com/cole-puckett/HTTP_Server) (POSIX sockets, C++ standard library)
 
 **Languages:** C++, Python, C
 

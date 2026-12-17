@@ -1,4 +1,4 @@
-# Junior Computer Science major at MTSU (class of 2028), AI concentration
+# Junior Computer Science major at MTSU (class of 2028)
 
 Building toward backend/systems engineering and AI infrastructure.
 
